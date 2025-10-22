@@ -4,7 +4,7 @@ public class test
     {
       System.out.println(".................");
       
-      System.out.println("Hello from Github");
+      System.out.println("Hello");
       
       System.out.println(".................");
     }
